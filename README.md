@@ -2,7 +2,7 @@
 
 # Houssam El Mossaid Idrissi
 
-Software engineer studying at **1337 · 42 Network** in Benguerir, Morocco. I build network services in C and C++ and the tools to deploy, monitor and recover them.
+Software engineer studying at **1337 · 42 Network** in Benguerir, Morocco. I build softwares.
 
 [Interactive portfolio](https://houssam-idrissi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/houssam-el-mossaid-idrissi/) · [Email](mailto:houssamidrissi.leet@gmail.com)
 
